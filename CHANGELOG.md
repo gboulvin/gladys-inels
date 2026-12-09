@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [1.1.0] - 2026-12-09
+
 ### Added
 
 - iNELS integration over the local network: a built-in MQTT client connects to the broker of the iNELS central unit (eLAN, BUS) and discovers switches and dimmable lights, with two-way state and commands. The device type codes await validation on real hardware.
@@ -20,4 +22,5 @@ the notes of the version's GitHub Release.
 
 - Template demo code (weather station, demo devices, Open-Meteo) removed; transport is now `local` only.
 
-[Unreleased]: https://github.com/gboulvin/gladys-inels/commits/main
+[Unreleased]: https://github.com/gboulvin/gladys-inels/compare/v1.1.0...HEAD
+[1.1.0]: https://github.com/gboulvin/gladys-inels/releases/tag/v1.1.0
