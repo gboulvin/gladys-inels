@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 534" width="800" height="534">
+  <rect width="800" height="534" fill="#0b3d6b"/>
+  <rect y="400" width="800" height="134" fill="#092f54"/>
+  <g transform="translate(400 190)" fill="none" stroke-linecap="round">
+    <circle r="78" fill="#fff" stroke="#e30613" stroke-width="10"/>
+    <path d="M-14 -34 L-14 6 A22 22 0 1 0 14 6 L14 -34" stroke="#0b3d6b" stroke-width="10" stroke-linejoin="round"/>
+    <path d="M0 -58 L0 -6" stroke="#e30613" stroke-width="10"/>
+    <path d="M-118 -40 A128 128 0 0 0 -118 40" stroke="#7fb8ea" stroke-width="8"/>
+    <path d="M118 -40 A128 128 0 0 1 118 40" stroke="#7fb8ea" stroke-width="8"/>
+  </g>
+  <text x="400" y="365" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="96" font-weight="bold" fill="#fff">iNELS</text>
+  <text x="400" y="450" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="30" fill="#7fb8ea">ELKO EP · MQTT local</text>
+  <text x="400" y="495" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#cfe3f7">Gladys Assistant</text>
+</svg>

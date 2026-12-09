@@ -12,6 +12,12 @@ the notes of the version's GitHub Release.
 
 ### Added
 
-- First version of the iNELS integration, created from the Gladys JavaScript template.
+- iNELS integration over the local network: a built-in MQTT client connects to the broker of the iNELS central unit (eLAN, BUS) and discovers switches and dimmable lights, with two-way state and commands. The device type codes await validation on real hardware.
+- Scene trigger "Device connection changed", scene actions "Switch an iNELS device" and "Refresh iNELS devices", and the "iNELS status" dashboard widget.
+- Documentation and manifest texts in English, French, German and Spanish; a new cover image.
+
+### Changed
+
+- Template demo code (weather station, demo devices, Open-Meteo) removed; transport is now `local` only.
 
 [Unreleased]: https://github.com/gboulvin/gladys-inels/commits/main
